@@ -1,0 +1,1 @@
+Uses strict_eq validator consensus with structured outputs.

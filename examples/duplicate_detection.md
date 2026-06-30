@@ -1,0 +1,1 @@
+Duplicate proposal example.

@@ -1,0 +1,1 @@
+Security spending below 10000 USDC allowed.
